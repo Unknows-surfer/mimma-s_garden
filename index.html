@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Mimma's Magical Garden 🌸</title>
+    <meta name="description"
+        content="Explore Mimma's enchanted pixel-art garden! A magical Minecraft-style tour through 20 beautiful flowers.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Welcome Screen -->
+    <div id="welcome-screen">
+        <div id="welcome-particles"></div>
+        <div class="welcome-content">
+            <div class="welcome-frame">
+                <img src="assets/phoebe.png" alt="Mimma" class="welcome-portrait">
+            </div>
+            <div class="welcome-text-box">
+                <h1 class="welcome-title">✨ Phoebe's Magical Garden ✨</h1>
+                <div class="dialogue-box">
+                    <p id="dialogue-text"></p>
+                    <span class="dialogue-cursor" id="dialogue-cursor">▼</span>
+                </div>
+                <button id="enter-btn" class="pixel-btn hidden">
+                    <span>🌸 Enter My Garden 🌸</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Viewport -->
+    <div id="viewport">
+        <div id="world"></div>
+    </div>
+
+    <!-- Mobile Controls -->
+    <div id="mobile-controls" class="hidden">
+        <div class="dpad">
+            <button class="dpad-btn" data-dir="up" aria-label="Move Up">▲</button>
+            <div class="dpad-mid">
+                <button class="dpad-btn" data-dir="left" aria-label="Move Left">◄</button>
+                <button class="dpad-btn dpad-center" data-dir="interact" aria-label="Interact">●</button>
+                <button class="dpad-btn" data-dir="right" aria-label="Move Right">►</button>
+            </div>
+            <button class="dpad-btn" data-dir="down" aria-label="Move Down">▼</button>
+        </div>
+    </div>
+
+    <!-- Flower Detail Popup -->
+    <div id="flower-popup" class="hidden">
+        <div class="popup-overlay"></div>
+        <div class="popup-card">
+            <button id="popup-close" class="popup-close-btn">✕</button>
+            <div class="popup-header">
+                <span class="popup-emoji" id="popup-emoji"></span>
+                <div>
+                    <h2 id="popup-name"></h2>
+                    <span class="rarity-badge" id="popup-rarity"></span>
+                </div>
+            </div>
+            <div class="popup-body">
+                <div class="popup-portrait-section">
+                    <img src="assets/phoebe.png" alt="Phoebe" class="popup-portrait">
+                    <div class="speech-bubble">
+                        <p id="popup-desc"></p>
+                    </div>
+                </div>
+                <div class="popup-fact" id="popup-fact"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interaction Hint -->
+    <div id="interaction-hint" class="hidden">
+        <span id="hint-text">Press <kbd>Space</kbd> or click</span>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
