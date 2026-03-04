@@ -1235,6 +1235,9 @@ body {
 
     #interaction-hint {
         bottom: 170px;
+        white-space: nowrap;
+        font-size: 6.5px;
+        padding: 6px 14px;
     }
 
     .dpad-btn {
